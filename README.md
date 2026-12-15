@@ -93,7 +93,7 @@ Using g++
 
     Compile:
 
-          g++ main.cpp -o library
+          g++ library_management_system.cpp -o library
 
     Run:
 
@@ -102,7 +102,7 @@ On Windows
 
     Compile:
 
-           g++ main.cpp -o library.exe
+           g++ library_management_system.cpp -o library.exe
 
     Run:
 
